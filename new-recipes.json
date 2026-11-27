@@ -24,5 +24,31 @@
    "Thin the sauce with a splash of milk or beef broth if you like"
   ],
   "added": "2026-11-27"
+ },
+ {
+  "id": "a-bills-sausage-gravy",
+  "src": "A",
+  "title": "Bill's Sausage Gravy",
+  "cat": "Breakfast",
+  "cal": 353,
+  "pro": 14,
+  "serves": "6",
+  "url": "https://www.allrecipes.com/recipe/51304/bills-sausage-gravy/",
+  "ing": [
+   "12 oz package maple-flavored sausage",
+   "3 Tbsp butter",
+   "1/4 cup all-purpose flour",
+   "3 cups whole milk",
+   "Salt and pepper to taste"
+  ],
+  "steps": [
+   "Brown and crumble the sausage in a large, deep skillet over medium-high heat",
+   "Lift the sausage out with a slotted spoon, leaving the drippings, and melt the butter into them",
+   "Whisk in the flour until smooth, lower to medium and cook until lightly browned",
+   "Slowly whisk in the milk and cook until thick; season with salt and pepper",
+   "Return the sausage and simmer 12-15 minutes, loosening with milk if it gets too thick; serve over biscuits",
+   "Leftovers keep 3 days in the fridge; reheat gently with a splash of milk"
+  ],
+  "added": "2026-11-27"
  }
 ]
