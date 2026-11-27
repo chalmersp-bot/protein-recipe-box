@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "id": "a-simple-beef-stroganoff",
+  "src": "A",
+  "title": "Simple Beef Stroganoff",
+  "cat": "Lunch & Dinner",
+  "cal": 679,
+  "pro": 29,
+  "serves": "4",
+  "url": "https://www.allrecipes.com/recipe/16311/simple-beef-stroganoff/",
+  "ing": [
+   "1 lb ground beef",
+   "8 oz egg noodles",
+   "10.5 oz can fat-free condensed cream of mushroom soup",
+   "1 Tbsp garlic powder, or to taste",
+   "1/2 cup sour cream",
+   "Salt and black pepper to taste"
+  ],
+  "steps": [
+   "Brown the ground beef in a large skillet over medium heat, 5-10 minutes",
+   "While it cooks, boil the egg noodles in salted water until just tender, 7-9 minutes, then drain",
+   "Drain the fat from the beef, stir in the soup and garlic powder, and simmer 10 minutes, stirring now and then",
+   "Take the pan off the heat, fold in the noodles and sour cream, and season with salt and pepper",
+   "Thin the sauce with a splash of milk or beef broth if you like"
+  ],
+  "added": "2026-11-27"
+ }
+]
